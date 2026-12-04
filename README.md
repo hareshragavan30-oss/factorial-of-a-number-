@@ -4,12 +4,9 @@
 ## AIM
 To write and execute an Assembly language program to perform the factorial of a number using 8051 Keil.
 
----
 
 ## APPARATUS REQUIRED
 - Personal computer with Keil software
-
----
 
 ## ALGORITHM
 1. **Start**
@@ -29,7 +26,7 @@ To write and execute an Assembly language program to perform the factorial of a 
 <img width="506" height="525" alt="image" src="https://github.com/user-attachments/assets/f3b47187-6f0f-490c-8704-f2973cb2b276" />
 
 
----
+
 
 ## PROGRAM
 ```asm
@@ -51,15 +48,18 @@ THICK: RET
 THIN:RET
 END
 
-```
-OUTPUT
 
-(Keil output screenshot can be inserted here)
+## OUTPUT
 
----
-MANUAL CALCULATIONS
+<img width="1073" height="548" alt="Screenshot 2026-12-04 103927" src="https://github.com/user-attachments/assets/d5a915a7-0b9c-4224-b968-285d3010523a" />
 
----
+
+
+## MANUAL CALCULATIONS
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/d9fd90e3-35fd-40a2-9e5b-c99d27d94214" />
+
+
+
 
 RESULT
 
